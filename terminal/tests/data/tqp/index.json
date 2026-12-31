@@ -1,0 +1,60 @@
+{
+  "source": "Synthetic packed bytes from Python Random(20261231); expected float32 from ref/tqp/tqp_ref_c.c.",
+  "nblocks": 64,
+  "fixtures": [
+    {
+      "type": "TQP5",
+      "type_id": 147,
+      "k": 5,
+      "block_bytes": 42,
+      "nblocks": 64,
+      "raw": "TQP5-synthetic-1.bin",
+      "f32": "TQP5-synthetic-1.f32"
+    },
+    {
+      "type": "TQP5",
+      "type_id": 147,
+      "k": 5,
+      "block_bytes": 42,
+      "nblocks": 64,
+      "raw": "TQP5-synthetic-2.bin",
+      "f32": "TQP5-synthetic-2.f32"
+    },
+    {
+      "type": "TQP6",
+      "type_id": 148,
+      "k": 6,
+      "block_bytes": 50,
+      "nblocks": 64,
+      "raw": "TQP6-synthetic-1.bin",
+      "f32": "TQP6-synthetic-1.f32"
+    },
+    {
+      "type": "TQP6",
+      "type_id": 148,
+      "k": 6,
+      "block_bytes": 50,
+      "nblocks": 64,
+      "raw": "TQP6-synthetic-2.bin",
+      "f32": "TQP6-synthetic-2.f32"
+    },
+    {
+      "type": "TQP7",
+      "type_id": 149,
+      "k": 7,
+      "block_bytes": 58,
+      "nblocks": 64,
+      "raw": "TQP7-synthetic-1.bin",
+      "f32": "TQP7-synthetic-1.f32"
+    },
+    {
+      "type": "TQP7",
+      "type_id": 149,
+      "k": 7,
+      "block_bytes": 58,
+      "nblocks": 64,
+      "raw": "TQP7-synthetic-2.bin",
+      "f32": "TQP7-synthetic-2.f32"
+    }
+  ]
+}

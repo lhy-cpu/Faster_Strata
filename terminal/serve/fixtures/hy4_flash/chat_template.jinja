@@ -1,0 +1,19 @@
+{# Synthetic server test fixture for the Hy4 marker and reasoning-effort protocol. #}
+{%- set HYTK = ':6124c78e' -%}
+{%- set effort = reasoning_effort | default('high') -%}
+{%- if effort not in ('no_think', 'low', 'high', 'max') -%}
+    {{- raise_exception('Unsupported effort in the Hy4 test: ' ~ effort) -}}
+{%- endif -%}
+{{- '<｜reasoning_mode' ~ HYTK ~ '｜>reasoning_effort:' ~ effort -}}
+{%- for message in messages -%}
+    {{- '<｜hy_start' ~ HYTK ~ '｜>' ~ message.role ~ '<｜hy_middle' ~ HYTK ~ '｜>' -}}
+    {{- message.content if message.content is string else '' -}}
+    {{- '<｜hy_end' ~ HYTK ~ '｜>' -}}
+{%- endfor -%}
+{%- if add_generation_prompt -%}
+    {{- '<｜hy_start' ~ HYTK ~ '｜>assistant<｜hy_middle' ~ HYTK ~ '｜>' -}}
+    {{- '<think' ~ HYTK ~ '>' -}}
+    {%- if effort == 'no_think' -%}
+        {{- '</think' ~ HYTK ~ '>' -}}
+    {%- endif -%}
+{%- endif -%}

@@ -1,0 +1,3 @@
+{"round":0,"arm":"stock","req":"pp247k","decode":28.9,"prompt":561.0,"prompt_n":241883,"n":56,"wall":433.42}
+{"round":0,"arm":"stream","req":"pp247k","decode":33.2,"prompt":1740.3,"prompt_n":241883,"n":55,"wall":140.82}
+{"round":0,"arm":"vram","req":"pp247k","decode":27.7,"prompt":566.1,"prompt_n":241883,"n":54,"wall":429.36}

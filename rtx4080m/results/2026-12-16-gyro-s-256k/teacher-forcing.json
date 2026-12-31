@@ -1,0 +1,23 @@
+{
+  "stockA": {
+    "positions": 5120,
+    "nll": 1.4823949494166042,
+    "top1": 0.6755859375,
+    "same_argmax": 1.0,
+    "mean_abs_dlogp": 0.0
+  },
+  "stockB": {
+    "positions": 5120,
+    "nll": 1.481333062810738,
+    "top1": 0.6732421875,
+    "same_argmax": 0.9599609375,
+    "mean_abs_dlogp": 0.08390026691953116
+  },
+  "new": {
+    "positions": 5120,
+    "nll": 1.4842673610302741,
+    "top1": 0.675,
+    "same_argmax": 0.9611328125,
+    "mean_abs_dlogp": 0.0827786421429689
+  }
+}

@@ -1,0 +1,4 @@
+{"round":0,"arm":"base","req":"chat","decode":48.9,"prompt":47.2,"prompt_n":27,"n":256,"wall":5.84}
+{"round":0,"arm":"base","req":"pp247k","decode":34.2,"prompt":1759.6,"prompt_n":241883,"n":55,"wall":139.37}
+{"round":0,"arm":"w23","req":"chat","decode":50.9,"prompt":45.5,"prompt_n":27,"n":256,"wall":5.68}
+{"round":0,"arm":"w23","req":"pp247k","decode":40.6,"prompt":1778.3,"prompt_n":241883,"n":54,"wall":137.62}

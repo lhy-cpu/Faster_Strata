@@ -1,0 +1,12 @@
+Synthetic blocks with no source model weights. Payload bytes use std::mt19937 seeded with 20261231.
+Expected values are from the scalar float64 oracles in engine/metal/tests/hy4_own_quant_test.cpp.
+
+q4k_gate.bin  Q4_K  8 blocks of 144 bytes  2048 values  -> q4k_gate.expected.txt
+q4k_down.bin  Q4_K  8 blocks of 144 bytes  2048 values  -> q4k_down.expected.txt
+q6k_down.bin  Q6_K  8 blocks of 210 bytes  2048 values  -> q6k_down.expected.txt
+q8_0_ffn.bin  Q8_0  8 blocks of 34 bytes  256 values  -> q8_0_ffn.expected.txt
+q8_0_embd.bin  Q8_0  8 blocks of 34 bytes  256 values  -> q8_0_embd.expected.txt
+bf16_out.bin  BF16  32 values  -> bf16_out.expected.txt
+q3k_gate.bin  Q3_K  8 blocks of 110 bytes  2048 values  -> q3k_gate.expected.txt
+iq2xxs_gate.bin  IQ2_XXS  8 blocks of 66 bytes  2048 values  -> iq2xxs_gate.expected.txt
+iq2xxs_grid.txt  the 256-row IQ2_XXS grid (index, 8 digits: 0=8 1=25 2=43), Appendix A of FORMAT-SPEC.md
